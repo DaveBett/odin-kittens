@@ -1,0 +1,9 @@
+<h1><%= @kitten.name %></h1>
+
+Age: <%= @kitten.age %><br>
+Cuteness: <%= @kitten.cuteness %>/10<br>
+Softness: <%= @kitten.softness %>/10<br>
+
+<%= button_to "Delete", @kitten, method: :delete,
+   data: { turbo_confirm: "Are you sure?" }  %>
+<%= link_to "Back", kittens_path %>
