@@ -26,8 +26,8 @@ class KittensController < ApplicationController
   end
 
   def update
-    if @kitten.update_attributes(params[:kitten])
-      redirect_to action: index
+    if @kitten.update(kitten_params)
+      redirect_to kittens_path
     else
       render :edit
     end

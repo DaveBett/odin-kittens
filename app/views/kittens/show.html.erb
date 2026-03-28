@@ -6,4 +6,6 @@ Softness: <%= @kitten.softness %>/10<br>
 
 <%= button_to "Delete", @kitten, method: :delete,
    data: { turbo_confirm: "Are you sure?" }  %>
+
+<%= button_to "Edit", edit_kitten_path(@kitten), method: :get %>
 <%= link_to "Back", kittens_path %>
